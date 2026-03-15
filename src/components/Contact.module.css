@@ -1,0 +1,227 @@
+.contact {
+  padding: var(--section-padding);
+  background: var(--color-bg-section);
+  position: relative;
+}
+
+.contactContainer {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+.contactHeader {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contactLabel {
+  font-family: var(--font-accent);
+  font-size: 1.3rem;
+  color: var(--color-secondary);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.contactTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--color-text-primary);
+  margin-bottom: 16px;
+}
+
+.contactSubtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contactForm {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border-light);
+}
+
+.contactFormRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.contactFormGroup {
+  margin-bottom: 20px;
+}
+
+.contactFormLabel {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+}
+
+.contactFormInput,
+.contactFormTextarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  background: var(--color-bg-section-alt);
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+.contactFormInput:focus,
+.contactFormTextarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(196, 30, 36, 0.1);
+}
+
+.contactFormInput::placeholder,
+.contactFormTextarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+.contactFormTextarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contactFormSubmit {
+  width: 100%;
+  padding: 16px;
+  background: var(--color-primary);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-base);
+  cursor: pointer;
+  border: none;
+}
+
+.contactFormSubmit:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(196, 30, 36, 0.3);
+}
+
+.contactSide {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contactCallCard {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  text-align: center;
+  color: white;
+}
+
+.contactCallIcon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.contactCallTitle {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.contactCallText {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.contactCallBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  background: white;
+  color: var(--color-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-base);
+  border: none;
+  cursor: pointer;
+}
+
+.contactCallBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contactInfoCard {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border-light);
+}
+
+.contactInfoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 12px 0;
+}
+
+.contactInfoItem + .contactInfoItem {
+  border-top: 1px solid var(--color-border-light);
+}
+
+.contactInfoIcon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contactInfoLabel {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.contactInfoValue {
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .contactFormRow {
+    grid-template-columns: 1fr;
+  }
+
+  .contactForm {
+    padding: 28px 20px;
+  }
+}

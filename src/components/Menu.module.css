@@ -1,0 +1,143 @@
+.menu {
+  padding: var(--section-padding);
+  background: var(--color-bg-darker);
+  position: relative;
+}
+
+.menu::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
+}
+
+.menuContainer {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+.menuHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.menuLabel {
+  font-family: var(--font-accent);
+  font-size: 1.3rem;
+  color: var(--color-secondary);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.menuTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: white;
+  margin-bottom: 16px;
+}
+
+.menuSubtitle {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.6);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.menuGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.menuCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+
+.menuCard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(196, 30, 36, 0.3);
+  box-shadow: 0 20px 50px rgba(196, 30, 36, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.menuCardImage {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.menuCardImage img {
+  transition: transform var(--transition-slow);
+}
+
+.menuCard:hover .menuCardImage img {
+  transform: scale(1.08);
+}
+
+.menuCardOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(15, 9, 7, 0.6) 0%, transparent 50%);
+  z-index: 1;
+}
+
+.menuCardPrice {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  padding: 6px 14px;
+  background: var(--color-primary);
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-radius: var(--radius-xl);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.menuCardBody {
+  padding: 24px;
+}
+
+.menuCardName {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.menuCardDesc {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.6;
+}
+
+.menuCardTag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 12px;
+  background: rgba(230, 126, 34, 0.15);
+  color: var(--color-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 768px) {
+  .menuGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .menuCardImage {
+    height: 180px;
+  }
+}
